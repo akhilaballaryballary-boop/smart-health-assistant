@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Smart Health Assistant</title>
+<style>
+body { font-family: Arial; text-align: center; }
+.container { margin-top: 50px; }
+button { padding: 10px 20px; margin: 10px; }
+</style>
+</head>
+
+<body>
+
+<div class="container" id="login">
+<h2>Login</h2>
+<input placeholder="Email"><br><br>
+<input placeholder="Password" type="password"><br><br>
+<button onclick="showSymptoms()">Login</button>
+</div>
+
+<div class="container" id="symptoms" style="display:none;">
+<h2>Select Symptoms</h2>
+<input type="checkbox"> Fever<br>
+<input type="checkbox"> Headache<br>
+<input type="checkbox"> Cough<br>
+<input type="checkbox"> Stomach Pain<br><br>
+<button onclick="showResult()">Predict</button>
+</div>
+
+<div class="container" id="result" style="display:none;">
+<h2>Result</h2>
+<p>Possible Disease: Fever / Cold</p>
+<p>Advice: Drink water & consult doctor</p>
+<button onclick="alert('Emergency Alert Sent!')">🚨 Emergency Help</button>
+</div>
+
+<script>
+function showSymptoms(){
+document.getElementById("login").style.display="none";
+document.getElementById("symptoms").style.display="block";
+}
+
+function showResult(){
+document.getElementById("symptoms").style.display="none";
+document.getElementById("result").style.display="block";
+}
+</script>
+
+</body>
+</html>
